@@ -68,7 +68,7 @@ const showCategoryWords = (id) => {
             <i class="ri-information-line text-2xl"></i>
             </div>
             
-            <div class="curso" onclick="pronounceWord('${
+            <div class="cursor-pointer" onclick="pronounceWord('${
               word?.word
             }')" class="!cursor-pointer">
             <button class="text-blue-600 hover:text-blue-800 transition-colors duration-200">
@@ -127,18 +127,3 @@ function pronounceWord(word) {
   utterance.lang = "en-EN";
   window.speechSynthesis.speak(utterance);
 }
-/*{
-    "word": "Cautious",
-    "meaning": "সতর্ক",
-    "pronunciation": "কশাস",
-    "level": 2,
-    "sentence": "Be cautious while crossing the road.",
-    "points": 2,
-    "partsOfSpeech": "adjective",
-    "synonyms": [
-        "careful",
-        "alert",
-        "watchful"
-    ],
-    "id": 3
-}*/

@@ -12,7 +12,7 @@ document.getElementById("manage-bars").addEventListener("click", () => {
       "duration-700",
       "ease-in-out",
       "transition-all",
-      "bg-gray-400/20"
+      "bg-gray-400",
     );
     Array.from(navItems.children).map((navItem) => {
       navItem.classList.add("block", "my-3", "cursor-pointer");
@@ -60,6 +60,7 @@ const handleLogin = () => {
   }
   const pass = document.getElementById("password");
   if (pass.value === "123456") {
+    alert("Successful Login !! ")
     hideElementsById(["hero-section"]);
     showElementsById(["faq", "lesson-container", "vocabulary", "main-header"]);
     window.scrollTo(0, 0);
