@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
@@ -29,6 +29,7 @@
 
   <body class="max-w-8xl mx-auto relative py-10">
     <!-- Header Section -->
+
     <header
       id="main-header"
       class="fixed top-0 left-0 right-0 z-50 bg-gray-100 shadow-md py-4 sm:px-16 px-4 flex justify-between items-center border border-gray-200"
@@ -39,7 +40,11 @@
       </div>
       <nav id="nav-items" class="sm:flex hidden gap-4">
         <button
-          onclick="document.getElementById('faq').scrollIntoView({behavior: 'smooth'})"
+          onclick="
+            document
+              .getElementById('faq')
+              .scrollIntoView({ behavior: 'smooth' })
+          "
           class="border border-sky-600 px-4 py-2 rounded text-sky-700"
         >
           <i
@@ -49,7 +54,11 @@
           >FAQ
         </button>
         <button
-          onclick="document.getElementById('vocabulary').scrollIntoView({behavior: 'smooth'})"
+          onclick="
+            document
+              .getElementById('vocabulary')
+              .scrollIntoView({ behavior: 'smooth' })
+          "
           class="border border-sky-600 px-4 py-2 rounded text-sky-700"
         >
           <i class="fa-solid fa-book-open fa-lg pr-2" style="color: #4d87ea"></i
@@ -71,6 +80,27 @@
         <i class="fa-solid fa-[25px] fa-bars"></i>
       </div>
     </header>
+
+    <section>
+      <div class="hover-3d">
+        <!-- content -->
+        <figure class="max-w-100 rounded-2xl">
+          <img
+            src="https://img.daisyui.com/images/stock/creditcard.webp"
+            alt="3D card"
+          />
+        </figure>
+        <!-- 8 empty divs needed for the 3D effect -->
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </section>
 
     <!-- Hero Section -->
     <section
@@ -111,11 +141,7 @@
         </button>
       </div>
       <div>
-        <img
-          src="images/hero-student.png"
-          alt="User Profile"
-          class=""
-        />
+        <img src="images/hero-student.png" alt="User Profile" class="" />
       </div>
     </section>
 
@@ -238,11 +264,7 @@
         <div class="text-center">
           <div class="flex justify-center items-center gap-2">
             <h1 class="text-lg font-semibold">English</h1>
-            <img
-              src="images/logo.png"
-              alt="Logo"
-              class="h-6"
-            />
+            <img src="images/logo.png" alt="Logo" class="h-6" />
             <h1>জানালা</h1>
           </div>
           <p class="text-sm mt-3">ইংরেজি শিক্ষার সমাধান</p>
